@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* --- Background & Layout --- */
+/* tau_rms/auth/auth.css */
+
+.auth-body {
+    /* Replace 'logo5.webp' with the actual name of your building image file */
+    background: url('../assets/images/logo5.webp') no-repeat center center/cover;
+
+    /* This adds a dark overlay so text remains readable */
+    box-shadow: inset 0 0 0 2000px rgba(15, 44, 68, 0.6);
+
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* --- The Login Card --- */
+.auth-box {
+    background: rgba(255, 255, 255, 0.1);
+    /* Semi-transparent */
+    backdrop-filter: blur(15px);
+    /* Glass blur effect */
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.auth-box h2 {
+    font-weight: 600;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+/* --- Input Fields --- */
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.9);
+    font-size: 14px;
+    color: #333;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    transform: scale(1.02);
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0, 201, 255, 0.5);
+    /* Cyan glow */
+}
+
+/* --- Buttons --- */
+.btn-auth {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 30px;
+    background: #00c9ff;
+    /* Cyan Accent */
+    color: #0f2c44;
+    /* Dark Text for contrast */
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.btn-auth:hover {
+    background: #fff;
+    color: #00c9ff;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 201, 255, 0.4);
+}
+
+/* --- Links --- */
+.switch-auth {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #eee;
+}
+
+.switch-auth a {
+    color: #00c9ff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.switch-auth a:hover {
+    text-decoration: underline;
+}
+
+/* --- Logo Animation --- */
+.auth-logo {
+    transition: transform 0.3s ease;
+}
+
+.auth-logo:hover {
+    transform: rotate(10deg) scale(1.1);
+}
